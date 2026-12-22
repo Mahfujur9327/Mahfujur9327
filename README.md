@@ -66,6 +66,7 @@ a custom PCB and a 3D-printed chassis.
 ---
 
 ## 🌐 Connect With Me
+Email: mahfujur9327@gmail.com
 
 [GitHub](https://github.com/Mahfujur9327)
 
