@@ -1,46 +1,76 @@
+<h1 align="center">Hi 👋, I'm Mahfujur Rahman</h1>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/Favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500&display=swap" rel="stylesheet">
-  <title>Abdullah's Bio</title>
-  <script src="https://kit.fontawesome.com/841811b8a8.js" crossorigin="anonymous"></script>
-</head>
-<body>
-  <section class="container">
-    <section class="rightInfo">
-      <p id="header">Hi. I'm <span style="font-weight: 500;">Mahfujur Rahman </span></p>
-      <div class="aboutInfo">
-        <p>Intelligent Manufacturing Engineering Student at <a href="[https://about.facebook.com/?utm_source=meta.com&utm_medium=redirect](http://www.zjnu.edu.cn/english/)"> <span style="font-weight: 500;">Meta</span></a>.</p>
-        
-        <p>Previously: </p>
-        <ul>
-          <li> Graduate Assistant (ML Expert) at <a href="fiu.edu.com" target="_blank"><span style="font-weight: 500; text-decoration: underline;">FIU</span></a></li>
-          <li>Freelance SWE at <a href="https://cew.kfupm.edu.sa/" target="_blank"><span style="font-weight: 500;"> RI, KFUPM</span></a></li>
-          <li>SWE at a startup called <a href="https://www.softwindtech.com/" target="_blank"><span style="font-weight: 500;">SoftwindTech Ltd.</span></a></li>
-          </ul>
-      </div>
-      <div class="links">
-        <a href='pdfs/Abdullah_resume.pdf' target="_blank"><button>View Resume</button></a>
-        <div class="icons">
-          <a href="https://www.linkedin.com/in/newabdullah/" target="_blank"><i class="fab fa-linkedin fa-3x"></i></a>
-          <a href="https://github.com/pwaabdullah/" target="_blank"><i class="fab fa-github fa-3x"></i></a>
-          <a href="https://scholar.google.com/citations?user=5FpaV00AAAAJ&hl=en" target="_blank"><i class="fab fa-google fa-3x"></i></a>
-          <a href="mailto:aamcse@gmail.com"><i class="fas fa-envelope fa-3x"></i></a>
-        </div>
-      </div>
-    </section>
-    
-    <section class="leftImage">
-      <p>
-      <img id="image" src="assets/pic.JPG" alt="Upper: Meta, Bottom: Champion, 2nd GCC Robotics Challenge at Qatar, 2017.">
-      Upper: Meta, Bottom: Champion, 2nd GCC Robotics Challenge at Qatar, 2017.
-    </p>
-    </section>
-  </section>
+<h3 align="center">
+Intelligent Manufacturing Engineering | Robotics | Embedded Systems
+</h3>
 
-</body>
+<p align="center">
+🇧🇩 Bangladesh | 🇨🇳 Zhejiang Normal University
+</p>
+
+---
+
+## 👨‍🎓 About Me
+
+- 🎓 BSc in Intelligent Manufacturing Engineering
+- 🏫 Zhejiang Normal University, China
+- 🏆 Chinese Government Scholarship (CSC) Recipient
+- 🤖 Interested in Robotics and Industrial Automation
+- 🔬 Exploring Human-Robot Collaboration and Smart Manufacturing
+- 🌱 Currently learning Embedded Systems, MATLAB and Python
+
+---
+
+## 🛠️ Technical Skills
+
+- Embedded C & STM32
+- Arduino
+- MATLAB & Python
+- SolidWorks & Mechanical Design
+- PCB Design
+- Sensor Integration
+- 3D Printing
+- Robotics and Automation
+
+---
+
+## 🚀 Featured Project
+
+### STM32 Autonomous Line-Following Robot
+
+An autonomous mobile robot developed through a team project
+using infrared sensors, differential motor control,
+a custom PCB and a 3D-printed chassis.
+
+- STM32F103C8T6 Microcontroller
+- Infrared Sensor-Based Navigation
+- PWM Motor Control
+- Custom PCB Integration
+- Successfully completed 10 consecutive laps
+
+![Robot Demo](https://raw.githubusercontent.com/Mahfujur9327/STM32-Autonomous-Line-Following-Robot/main/media/demo.gif)
+
+[Explore Project →](https://github.com/Mahfujur9327/STM32-Autonomous-Line-Following-Robot)
+
+---
+
+## 🔬 Research Interests
+
+- Intelligent Manufacturing
+- Autonomous Mobile Robots
+- Human-Robot Collaboration
+- Industrial Automation
+- Artificial Intelligence in Manufacturing
+- Smart Sensing Systems
+
+---
+
+## 🌐 Connect With Me
+
+[GitHub](https://github.com/Mahfujur9327)
+
+---
+
+<p align="center">
+Building intelligent machines through engineering and innovation.
+</p>
